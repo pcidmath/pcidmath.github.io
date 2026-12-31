@@ -8,6 +8,21 @@
 <style>
 :root {color-scheme:light; --ink:#242424; --link:#234b78; --muted:#555;}
 *{box-sizing:border-box} body{margin:0;background:#fff;color:var(--ink);font:18px/1.65 Georgia,'Times New Roman',serif} main{max-width:920px;margin:72px auto;padding:0 32px} h1{font-size:42px;font-weight:normal;line-height:1.15;margin:0 0 30px} h2{font-size:23px;font-weight:normal;margin:30px 0 10px} p{margin:0 0 16px} a{color:var(--link);text-underline-offset:3px} a:hover{text-decoration-thickness:2px} a:focus-visible{outline:2px solid var(--link);outline-offset:4px} .profile{display:grid;grid-template-columns:minmax(0,1fr) 235px;gap:44px;align-items:start} .photo{width:100%;height:auto;display:block;margin-top:5px} .contact{font-size:16px;color:var(--muted)} .profile h2:first-child{margin-top:0} .papers{border-top:1px solid #ddd;margin-top:36px;padding-top:4px} [hidden]{display:none!important} @media(max-width:650px){main{margin:36px auto;padding:0 22px}h1{font-size:36px;margin-bottom:22px}.profile{grid-template-columns:1fr;gap:20px}.photo{width:min(235px,100%);grid-row:1}body{font-size:17px}}
+@media (min-width: 800px) {
+    main {
+        max-width: 1100px;
+    }
+
+    .profile {
+        grid-template-columns: minmax(0, 1fr) 350px;
+    }
+
+    .profile img {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+    }
+}
 </style>
 </head>
 <body>
